@@ -173,3 +173,12 @@ Your hero is ready to fight!
 | `Stat budget exceeded`                          | `attack + defense` must be at most 12                     |
 | `The arena needs to be in registration state`   | A match is running, wait for the next one                 |
 | `register` reverts without a clear message      | Check the names `I_ARENA`, `I_OWNER` and `I_NAME`         |
+
+### Useful commands
+
+- Store the abi of a build contract into a json file
+
+```
+  forge inspect Hero abi --json > abi/Hero.json
+  forge inspect Arena abi --json > abi/Arena.json
+```
